@@ -74,3 +74,43 @@
 | |Calculate |0.274 |0.338 |0.426 |5.390 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
 | |Download |6.091 |6.114 |0.472 |7.352 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
 | |**Total** |7.423 |7.510 |0.806 |14.878 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+
+
+## System 3
+
+
+|            |     |
+|------------|-----|
+|**CPU** |Intel(R) Core(TM) i7-4600U CPU @ 2.10GHz |
+|**GPU** | Intel(R) HD Graphics 4400 |
+|**Graphics Driver** |4.3.0 - Build 20.19.15.4963 |
+|**Device Name** |Intel RealSense D435 |
+
+**Stream Type**: Depth, **Resolution**: 1280 x 720
+
+|Filter Name |Step |Median(m)   |Mean(m)  |STD(m)  |Max(m)  | Max FPS |
+|------------|-----|------------|---------|--------|--------|---------|
+|colorizer |Calculate |12.470 |12.808 |1.843 |27.310 |60 ![60](https://placehold.it/15/6fe837/000000?text=+) |
+|pointcloud |Calculate |1.995 |2.827 |7.240 |91.030 |60 ![60](https://placehold.it/15/6fe837/000000?text=+) |
+|spatial_filter |Calculate |41.219 |41.598 |1.856 |51.867 |15 ![15](https://placehold.it/15/eff70c/000000?text=+) |
+|temporal_filter |Calculate |3.509 |3.750 |0.689 |6.967 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+|disparity_transform |Calculate |3.772 |4.192 |0.951 |7.857 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+|threshold_filter |Calculate |1.312 |1.481 |0.414 |4.381 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+|decimation_filter |Calculate |3.018 |3.189 |0.533 |6.068 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+|gl::colorizer | Upload |1.985 |2.232 |0.890 |11.604 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |Calculate |2.544 |2.735 |0.662 |8.822 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |Download |8.551 |8.963 |2.394 |37.135 |60 ![60](https://placehold.it/15/6fe837/000000?text=+) |
+| |**Total** |13.350 |13.931 |3.721 |57.563 |30 ![30](https://placehold.it/15/82c13e/000000?text=+) |
+|gl::pointcloud | Upload |1.630 |1.819 |0.450 |3.859 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |Calculate |0.178 |0.278 |1.007 |12.562 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |**Total** |1.809 |2.098 |1.192 |15.407 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+
+**Stream Type**: Color, **Resolution**: 1920 x 1080
+
+|Filter Name |Step |Median(m)   |Mean(m)  |STD(m)  |Max(m)  | Max FPS |
+|------------|-----|------------|---------|--------|--------|---------|
+|yuy_decoder |Calculate |2.320 |2.506 |0.516 |4.822 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+|gl::yuy_decoder | Upload |1.925 |2.060 |0.358 |4.072 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |Calculate |3.628 |4.107 |1.102 |12.258 |90 ![90](https://placehold.it/15/35ff4d/000000?text=+) |
+| |Download |15.351 |15.620 |1.053 |21.062 |30 ![30](https://placehold.it/15/82c13e/000000?text=+) |
+| |**Total** |21.514 |21.789 |1.984 |36.883 |30 ![30](https://placehold.it/15/82c13e/000000?text=+) |
